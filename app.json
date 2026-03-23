@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Eyal",
+    "slug": "eyal-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "eyal",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#f5f5f7"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.eyal.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#f5f5f7"
+      },
+      "package": "com.eyal.app"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}

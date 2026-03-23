@@ -1,0 +1,16 @@
+export const Colors = {
+  bg: '#f5f5f7',
+  bg2: '#ffffff',
+  bg3: '#ebebed',
+  bg4: '#f9f9fb',
+  border: 'rgba(0,0,0,0.08)',
+  border2: 'rgba(0,0,0,0.14)',
+  text: '#1d1d1f',
+  text2: '#6e6e73',
+  text3: '#aeaeb2',
+  green: '#28c76f',
+  blue: '#0071e3',
+  orange: '#ff9f0a',
+  red: '#ff3b30',
+  purple: '#8e44ef',
+} as const;
